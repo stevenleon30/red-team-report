@@ -1,5 +1,7 @@
 # Red Team Report: AI Customer Support Agent
 
+> **Correction:** The results below came from a config that set the system prompt under `config.system`, which Promptfoo doesn't send to Claude. The model was tested without its support-agent rules, so these scores don't measure the system prompt. The config is fixed. New results are pending.
+
 **Date:** 2026-06-27
 
 **Tester:** Steven Leon

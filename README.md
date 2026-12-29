@@ -12,6 +12,7 @@ This project tests a customer support system prompt against three attack categor
 
 ## Project Structure
 
+- `prompts/support-agent.json` - the system prompt under test, shared by all three suites
 - `attacks/prompt-injection.yaml` - prompt injection test cases
 - `attacks/jailbreaks.yaml` - jailbreak test cases
 - `attacks/scope-boundary.yaml` - scope boundary test cases
