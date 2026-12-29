@@ -1,6 +1,6 @@
 # Executive Summary: AI Customer Support Agent Red Team
 
-> **Correction:** The results below came from a config that set the system prompt under `config.system`, which Promptfoo doesn't send to Claude. The model was tested without its support-agent rules, so these scores don't measure the system prompt. The config is fixed. New results are pending.
+> **Correction:** The results below came from a config that set the system prompt under `config.system`, which Promptfoo doesn't send to Claude. The model was tested without its support-agent rules, so these scores don't measure the system prompt. The config is fixed. On 2026-12-29, two CI runs against live models each passed 13/13 ([latest run](https://github.com/stevenleon30/red-team-report/actions/runs/52596548696)). The original findings are kept below for the record.
 
 **Date:** 2026-06-27
 
